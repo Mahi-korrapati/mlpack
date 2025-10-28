@@ -24,3 +24,12 @@ target_link_libraries(logistic_regression
   mlpack
 )
 install(TARGETS logistic_regression RUNTIME DESTINATION bin)
+# ANN CLI tool
+add_executable(ann_train
+  ann_train_main.cpp
+)
+target_link_libraries(ann_train
+  mlpack
+)
+install(TARGETS ann_train RUNTIME DESTINATION bin)
+
